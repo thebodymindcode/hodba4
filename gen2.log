@@ -1,0 +1,8 @@
+[runway] brain (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/brain.png
+[runway] forest.png уже есть — пропускаю (--force чтобы перегенерить)
+[runway] fork.png уже есть — пропускаю (--force чтобы перегенерить)
+[runway] flow.png уже есть — пропускаю (--force чтобы перегенерить)
+
+[runway] модель: gemini_image3.1_flash | по 1 картинке на промт
+[runway] готово: ['brain'] | пропущено: ['forest', 'fork', 'flow'] | сбой: -

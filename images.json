@@ -1,0 +1,47 @@
+{
+  "slug": "hodba-statya",
+  "style_base": "Cinematic photorealistic editorial photography for a premium magazine, cold misty early morning, desaturated graphite and fog tones with one warm sunrise-orange light source, 35mm film grain, shallow depth of field, natural light only, quiet and serious mood.",
+  "negative": "No text, no letters, no numbers, no watermark, no logo, no cartoon, no illustration, no golden hour oversaturation, no fitness stock cliche, no gym, no visible faces, no Asian or African features, no elderly people in folk clothing.",
+  "images": [
+    {
+      "id": "hero",
+      "ratio": "1152:896",
+      "prompt": "Wide cinematic frame, strictly from behind: a modern young Slavic European woman in a dark technical coat walks alone down the middle of an empty city street at 6 a.m., long shadow ahead of her, cold fog between the buildings, one thin band of sunrise orange light at the end of the street, wet grey asphalt, she is small in a huge empty frame, back of head only, face completely hidden"
+    },
+    {
+      "id": "path",
+      "ratio": "1152:896",
+      "prompt": "Empty narrow gravel path along a misty park meadow at dawn, no people at all, tall bare trees on both sides, faint footprints in the wet sand, low pale sun in the fog behind the trees, cold grey-green tones, feeling of a route walked by the same person every day for years, quiet archival mood"
+    },
+    {
+      "id": "crowd",
+      "ratio": "1152:896",
+      "prompt": "Very high angle cinematic shot of a wide empty city crosswalk at cold foggy dawn, sharp white geometric stripes on wet grey asphalt, three distant walking silhouettes seen from above as small dark shapes with motion blur, long shadows, documentary top-down composition, cold graphite palette"
+    },
+    {
+      "id": "cell",
+      "ratio": "1152:896",
+      "prompt": "Extreme macro scientific image of glowing mitochondria inside muscle tissue, dense cluster of tiny warm orange energy centres burning inside a dark graphite-blue cellular structure, electron microscope aesthetic with cinematic light, deep black background, sharp organic texture, feeling of small power plants switching on"
+    },
+    {
+      "id": "brain",
+      "ratio": "1152:896",
+      "prompt": "Dark laboratory table with a stack of medical scan film sheets showing abstract cross sections of a human head, one warm orange desk lamp lighting them from the side, cold blue shadows, notebook and pencil beside, quiet scientific research still life, cinematic film grain"
+    },
+    {
+      "id": "forest",
+      "ratio": "1152:896",
+      "prompt": "Strictly from behind: a modern young Slavic European man in a plain dark jacket walks away from the camera along a wet forest trail in thick morning fog, tall pines dissolving in haze, back of head only, face completely hidden, cold green-grey tones, a single warm ray of low sun cutting through the trees ahead of him, calm and spacious"
+    },
+    {
+      "id": "fork",
+      "ratio": "1152:896",
+      "prompt": "Cinematic wide shot of a path splitting into two directions on a foggy morning embankment, wet stone surface reflecting a thin line of sunrise orange, empty benches, city skyline dissolved in cold haze, no people, feeling of an open decision, quiet premium editorial photography"
+    },
+    {
+      "id": "flow",
+      "ratio": "1152:896",
+      "prompt": "Strictly from behind: a small group of five modern Slavic European adults in dark everyday coats walking together in the same direction along a wide river embankment at sunrise, backs only, faces completely hidden, cold fog over the water, warm orange light spreading along the horizon ahead of them, long reflections on wet stone, cinematic hopeful mood"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[runway] hero (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/hero.png
+[runway] path (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/path.png
+[runway] crowd (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+Traceback (most recent call last):
+  File "/Users/q8111706yandex.ru/hodba/nb2.py", line 163, in <module>
+    fail = generate(spec_path, force=force, only=only)
+  File "/Users/q8111706yandex.ru/hodba/nb2.py", line 119, in generate
+    task = create(model, prompt, ratio)
+  File "/Users/q8111706yandex.ru/hodba/nb2.py", line 94, in create
+    ).wait_for_task_output(timeout=600)
+      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/runwayml/lib/polling.py", line 97, in wait_for_task_output
+    raise TaskFailedError(task_details)
+runwayml.TaskFailedError: Task failed
+[runway] hero.png уже есть — пропускаю (--force чтобы перегенерить)
+[runway] path.png уже есть — пропускаю (--force чтобы перегенерить)
+[runway] crowd (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/crowd.png
+[runway] cell (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/cell.png
+[runway] brain (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/brain.png
+[runway] forest (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/forest.png
+[runway] fork (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/fork.png
+[runway] flow (1152:896) -> Nano Banana 2 [gemini_image3.1_flash] ...
+  [ok] -> /Users/q8111706yandex.ru/hodba/images/flow.png
+
+[runway] модель: gemini_image3.1_flash | по 1 картинке на промт
+[runway] готово: ['crowd', 'cell', 'brain', 'forest', 'fork', 'flow'] | пропущено: ['hero', 'path'] | сбой: -
